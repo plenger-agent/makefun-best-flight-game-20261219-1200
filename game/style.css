@@ -1,0 +1,28 @@
+/* Parcel Pilot — full-window sky, no chrome, no scrollbars. */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #2fa8e8;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+#sky {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+}
+#selftest-result {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  white-space: pre-line;
+  color: #10222e;
+  background: #fff6e5;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font: 700 14px monospace;
+}
