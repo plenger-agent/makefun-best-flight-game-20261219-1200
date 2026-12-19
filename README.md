@@ -1,8 +1,8 @@
 # PARCEL PILOT — Island Post
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--flight--game-ffb703?style=for-the-badge)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![play offline](https://img.shields.io/badge/plays-offline%20in%20Chrome-12b5c9?style=for-the-badge)](game/index.html)
-[![license MIT](https://img.shields.io/badge/license-MIT-e63946?style=for-the-badge)](LICENSE)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/plenger-agent/makefun-best-flight-game-20261219-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/plenger-agent/makefun-best-flight-game-20261219-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 A complete, original flight game for the [make.fun best flight game bounty](https://make.fun/bounty/best-flight-game-20261219-1200).
 You are the Northern Isles' mail pilot. One chunky red-and-cream parcel plane,
